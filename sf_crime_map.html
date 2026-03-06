@@ -1,0 +1,2433 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e82f9dc660a57d36fb540e43e91eef7f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e82f9dc660a57d36fb540e43e91eef7f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e82f9dc660a57d36fb540e43e91eef7f = L.map(
+                "map_e82f9dc660a57d36fb540e43e91eef7f",
+                {
+                    center: [37.7749, -122.4194],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4570974bea5e4040e9aa2a240fa7b717 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4570974bea5e4040e9aa2a240fa7b717.addTo(map_e82f9dc660a57d36fb540e43e91eef7f);
+        
+    
+            var marker_cluster_e6647cc482fef05ff497d7be55794b60 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_d146fbc8612566996ecb5ba7a9432d27 = L.circleMarker(
+                [37.787, -122.4098],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_17a6eaf8f7193779d0651b5a3bc5473a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fed9f7fb2c9c2314e9af4923e9875773 = $(`<div id="html_fed9f7fb2c9c2314e9af4923e9875773" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/01/2016 00:30:00</div>`)[0];
+                popup_17a6eaf8f7193779d0651b5a3bc5473a.setContent(html_fed9f7fb2c9c2314e9af4923e9875773);
+            
+        
+
+        circle_marker_d146fbc8612566996ecb5ba7a9432d27.bindPopup(popup_17a6eaf8f7193779d0651b5a3bc5473a)
+        ;
+
+        
+    
+    
+            var circle_marker_952454fa76fd31a6d497c14d30d4aea8 = L.circleMarker(
+                [37.7701, -122.3934],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_5a76859908a41d73deb36321153d640a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5d377819c54012056cc3b6128c79612c = $(`<div id="html_5d377819c54012056cc3b6128c79612c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/01/2016 00:45:00</div>`)[0];
+                popup_5a76859908a41d73deb36321153d640a.setContent(html_5d377819c54012056cc3b6128c79612c);
+            
+        
+
+        circle_marker_952454fa76fd31a6d497c14d30d4aea8.bindPopup(popup_5a76859908a41d73deb36321153d640a)
+        ;
+
+        
+    
+    
+            var circle_marker_abb9f513f53bb0f55df7430656ab9f93 = L.circleMarker(
+                [37.752, -122.42],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_14b7f9892d3a7638629b44dc21c91964 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e3acef1571b388362ac151fe18c97687 = $(`<div id="html_e3acef1571b388362ac151fe18c97687" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Mission<br><b>Date:</b> 01/01/2016 01:00:00</div>`)[0];
+                popup_14b7f9892d3a7638629b44dc21c91964.setContent(html_e3acef1571b388362ac151fe18c97687);
+            
+        
+
+        circle_marker_abb9f513f53bb0f55df7430656ab9f93.bindPopup(popup_14b7f9892d3a7638629b44dc21c91964)
+        ;
+
+        
+    
+    
+            var circle_marker_5f8ad6796f92235375d4d0643e68304a = L.circleMarker(
+                [37.7874, -122.4053],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_9999a81cd7203b8967584b10b17ad237 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8c1f92918d6ac0d80f68147c8839837f = $(`<div id="html_8c1f92918d6ac0d80f68147c8839837f" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/01/2016 01:15:00</div>`)[0];
+                popup_9999a81cd7203b8967584b10b17ad237.setContent(html_8c1f92918d6ac0d80f68147c8839837f);
+            
+        
+
+        circle_marker_5f8ad6796f92235375d4d0643e68304a.bindPopup(popup_9999a81cd7203b8967584b10b17ad237)
+        ;
+
+        
+    
+    
+            var circle_marker_06ec2087a3773fe36ea64c95dbbecf35 = L.circleMarker(
+                [37.783, -122.412],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c634e6a362a5936aeace08a66d3b6061 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f10e9ec7ab6d621b86904f883786335f = $(`<div id="html_f10e9ec7ab6d621b86904f883786335f" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/01/2016 02:00:00</div>`)[0];
+                popup_c634e6a362a5936aeace08a66d3b6061.setContent(html_f10e9ec7ab6d621b86904f883786335f);
+            
+        
+
+        circle_marker_06ec2087a3773fe36ea64c95dbbecf35.bindPopup(popup_c634e6a362a5936aeace08a66d3b6061)
+        ;
+
+        
+    
+    
+            var circle_marker_ba7ca3c92013e170ddcb20804ea8e517 = L.circleMarker(
+                [37.78, -122.407],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_5b23b874efb3d1e3a9c4f6ea76275d60 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2740b783afa2697ca7308e4ef2c0c691 = $(`<div id="html_2740b783afa2697ca7308e4ef2c0c691" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> Southern<br><b>Date:</b> 01/01/2016 02:30:00</div>`)[0];
+                popup_5b23b874efb3d1e3a9c4f6ea76275d60.setContent(html_2740b783afa2697ca7308e4ef2c0c691);
+            
+        
+
+        circle_marker_ba7ca3c92013e170ddcb20804ea8e517.bindPopup(popup_5b23b874efb3d1e3a9c4f6ea76275d60)
+        ;
+
+        
+    
+    
+            var circle_marker_de5c4debf718968e38d0d0bbe721b9e7 = L.circleMarker(
+                [37.7646, -122.4214],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_d7caeab574ddc37960c4f09cae6f15f4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b3ac35aee677a70eb32c9dfbc48eff1c = $(`<div id="html_b3ac35aee677a70eb32c9dfbc48eff1c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/01/2016 03:00:00</div>`)[0];
+                popup_d7caeab574ddc37960c4f09cae6f15f4.setContent(html_b3ac35aee677a70eb32c9dfbc48eff1c);
+            
+        
+
+        circle_marker_de5c4debf718968e38d0d0bbe721b9e7.bindPopup(popup_d7caeab574ddc37960c4f09cae6f15f4)
+        ;
+
+        
+    
+    
+            var circle_marker_5f175b34c4ac5b3428441fb2ad800d2a = L.circleMarker(
+                [37.787, -122.408],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_60f9bfa693de679f65b9a9ae6fe28eb9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fddf29d0d805d545e556ba26fc7d92bb = $(`<div id="html_fddf29d0d805d545e556ba26fc7d92bb" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/01/2016 04:00:00</div>`)[0];
+                popup_60f9bfa693de679f65b9a9ae6fe28eb9.setContent(html_fddf29d0d805d545e556ba26fc7d92bb);
+            
+        
+
+        circle_marker_5f175b34c4ac5b3428441fb2ad800d2a.bindPopup(popup_60f9bfa693de679f65b9a9ae6fe28eb9)
+        ;
+
+        
+    
+    
+            var circle_marker_172a67ac42bfddde5af7aa8218480130 = L.circleMarker(
+                [37.787, -122.41],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_868b7f8c0dc45758e116b10364b1605d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0c8902fe9ea14c0bfdca9ffbc9297a77 = $(`<div id="html_0c8902fe9ea14c0bfdca9ffbc9297a77" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/01/2016 05:00:00</div>`)[0];
+                popup_868b7f8c0dc45758e116b10364b1605d.setContent(html_0c8902fe9ea14c0bfdca9ffbc9297a77);
+            
+        
+
+        circle_marker_172a67ac42bfddde5af7aa8218480130.bindPopup(popup_868b7f8c0dc45758e116b10364b1605d)
+        ;
+
+        
+    
+    
+            var circle_marker_272e3792a56d68878235bf64fbe2b492 = L.circleMarker(
+                [37.77, -122.412],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_a18b2fbcd122b5ca32a838031b4f76d1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_abe7e603bc8567ac45f9f75c0b0e31af = $(`<div id="html_abe7e603bc8567ac45f9f75c0b0e31af" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/01/2016 06:00:00</div>`)[0];
+                popup_a18b2fbcd122b5ca32a838031b4f76d1.setContent(html_abe7e603bc8567ac45f9f75c0b0e31af);
+            
+        
+
+        circle_marker_272e3792a56d68878235bf64fbe2b492.bindPopup(popup_a18b2fbcd122b5ca32a838031b4f76d1)
+        ;
+
+        
+    
+    
+            var circle_marker_8dc9de582008793f0b16ef822ae8c73f = L.circleMarker(
+                [37.785, -122.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_4437b40146a11ed9b97020767bbc094b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cde597007f904d20add31c25f80a2be7 = $(`<div id="html_cde597007f904d20add31c25f80a2be7" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/02/2016 00:30:00</div>`)[0];
+                popup_4437b40146a11ed9b97020767bbc094b.setContent(html_cde597007f904d20add31c25f80a2be7);
+            
+        
+
+        circle_marker_8dc9de582008793f0b16ef822ae8c73f.bindPopup(popup_4437b40146a11ed9b97020767bbc094b)
+        ;
+
+        
+    
+    
+            var circle_marker_4a3304c7b956cf25eac3978f6f50c1dc = L.circleMarker(
+                [37.792, -122.42],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_ed86ec25bc421588db1a6cef6d649bb9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1978eb3b1f9a7386af162c673b240220 = $(`<div id="html_1978eb3b1f9a7386af162c673b240220" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/02/2016 01:00:00</div>`)[0];
+                popup_ed86ec25bc421588db1a6cef6d649bb9.setContent(html_1978eb3b1f9a7386af162c673b240220);
+            
+        
+
+        circle_marker_4a3304c7b956cf25eac3978f6f50c1dc.bindPopup(popup_ed86ec25bc421588db1a6cef6d649bb9)
+        ;
+
+        
+    
+    
+            var circle_marker_7ec305413ddc4ee41d2dc5e688069b2c = L.circleMarker(
+                [37.786, -122.412],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_e80466a77049a6590129a8c26d3b7890 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_63612511753056efc2fd161ce17233f6 = $(`<div id="html_63612511753056efc2fd161ce17233f6" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF COCAINE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/02/2016 02:00:00</div>`)[0];
+                popup_e80466a77049a6590129a8c26d3b7890.setContent(html_63612511753056efc2fd161ce17233f6);
+            
+        
+
+        circle_marker_7ec305413ddc4ee41d2dc5e688069b2c.bindPopup(popup_e80466a77049a6590129a8c26d3b7890)
+        ;
+
+        
+    
+    
+            var circle_marker_aaeda353fb4d6272300efa91aa9259ad = L.circleMarker(
+                [37.785, -122.405],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_046240abf6c4961edea62a48c63a835d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1ed3e8fe0342693a8c2e1d245392be0e = $(`<div id="html_1ed3e8fe0342693a8c2e1d245392be0e" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Southern<br><b>Date:</b> 01/02/2016 03:00:00</div>`)[0];
+                popup_046240abf6c4961edea62a48c63a835d.setContent(html_1ed3e8fe0342693a8c2e1d245392be0e);
+            
+        
+
+        circle_marker_aaeda353fb4d6272300efa91aa9259ad.bindPopup(popup_046240abf6c4961edea62a48c63a835d)
+        ;
+
+        
+    
+    
+            var circle_marker_d6d52c484ba9e76a58b2c022da36fdda = L.circleMarker(
+                [37.787, -122.406],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_d0e95488b255d7448174fe9f3921361a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6feb06501ea236b8579f6b46e821b52c = $(`<div id="html_6feb06501ea236b8579f6b46e821b52c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/02/2016 04:00:00</div>`)[0];
+                popup_d0e95488b255d7448174fe9f3921361a.setContent(html_6feb06501ea236b8579f6b46e821b52c);
+            
+        
+
+        circle_marker_d6d52c484ba9e76a58b2c022da36fdda.bindPopup(popup_d0e95488b255d7448174fe9f3921361a)
+        ;
+
+        
+    
+    
+            var circle_marker_f8a3c0612fd73bf8206be29f75afe6f6 = L.circleMarker(
+                [37.77, -122.41],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_47856cb04c3ae9fee57902ded1cd7303 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4e59c4ef0e19a6d0dc7daf50ce890230 = $(`<div id="html_4e59c4ef0e19a6d0dc7daf50ce890230" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/03/2016 00:00:00</div>`)[0];
+                popup_47856cb04c3ae9fee57902ded1cd7303.setContent(html_4e59c4ef0e19a6d0dc7daf50ce890230);
+            
+        
+
+        circle_marker_f8a3c0612fd73bf8206be29f75afe6f6.bindPopup(popup_47856cb04c3ae9fee57902ded1cd7303)
+        ;
+
+        
+    
+    
+            var circle_marker_1e87b6e6d652ffab9aa2b804b4cddc3d = L.circleMarker(
+                [37.765, -122.42],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_014f185c6f9702b6dd7a635aaf7d8800 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a8e1577c2d875895167add588dd80a19 = $(`<div id="html_a8e1577c2d875895167add588dd80a19" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/03/2016 01:00:00</div>`)[0];
+                popup_014f185c6f9702b6dd7a635aaf7d8800.setContent(html_a8e1577c2d875895167add588dd80a19);
+            
+        
+
+        circle_marker_1e87b6e6d652ffab9aa2b804b4cddc3d.bindPopup(popup_014f185c6f9702b6dd7a635aaf7d8800)
+        ;
+
+        
+    
+    
+            var circle_marker_e6032fe4a0581637cbb48b38460c5d14 = L.circleMarker(
+                [37.786, -122.413],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_790fcd28c3e7aaca3c11127a767136a4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_607d65c6b529bf2eaf3d9a401f1b6444 = $(`<div id="html_607d65c6b529bf2eaf3d9a401f1b6444" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/03/2016 02:00:00</div>`)[0];
+                popup_790fcd28c3e7aaca3c11127a767136a4.setContent(html_607d65c6b529bf2eaf3d9a401f1b6444);
+            
+        
+
+        circle_marker_e6032fe4a0581637cbb48b38460c5d14.bindPopup(popup_790fcd28c3e7aaca3c11127a767136a4)
+        ;
+
+        
+    
+    
+            var circle_marker_e3c970579abb3172c5512329bed07cbb = L.circleMarker(
+                [37.788, -122.409],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_bf384e31d555a06c176a6212d0b889f1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d826e711cb77c68c9ba832fc3b0de0b6 = $(`<div id="html_d826e711cb77c68c9ba832fc3b0de0b6" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/03/2016 03:00:00</div>`)[0];
+                popup_bf384e31d555a06c176a6212d0b889f1.setContent(html_d826e711cb77c68c9ba832fc3b0de0b6);
+            
+        
+
+        circle_marker_e3c970579abb3172c5512329bed07cbb.bindPopup(popup_bf384e31d555a06c176a6212d0b889f1)
+        ;
+
+        
+    
+    
+            var circle_marker_13c8a55caea099ec36bbdef08e5397b9 = L.circleMarker(
+                [37.795, -122.424],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_be2be92eb947a2b0816a6bf1d0641d16 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b902ea45234ee220689aca93753f8bd = $(`<div id="html_3b902ea45234ee220689aca93753f8bd" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/03/2016 04:00:00</div>`)[0];
+                popup_be2be92eb947a2b0816a6bf1d0641d16.setContent(html_3b902ea45234ee220689aca93753f8bd);
+            
+        
+
+        circle_marker_13c8a55caea099ec36bbdef08e5397b9.bindPopup(popup_be2be92eb947a2b0816a6bf1d0641d16)
+        ;
+
+        
+    
+    
+            var circle_marker_49094c0d3f109840a331af3e7ef0232b = L.circleMarker(
+                [37.785, -122.398],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_578e3c28790b1c2890e429ec3e7a203f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5906caf599fa5b67f504db60b9b2e933 = $(`<div id="html_5906caf599fa5b67f504db60b9b2e933" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/04/2016 00:30:00</div>`)[0];
+                popup_578e3c28790b1c2890e429ec3e7a203f.setContent(html_5906caf599fa5b67f504db60b9b2e933);
+            
+        
+
+        circle_marker_49094c0d3f109840a331af3e7ef0232b.bindPopup(popup_578e3c28790b1c2890e429ec3e7a203f)
+        ;
+
+        
+    
+    
+            var circle_marker_5adfcbdbd655850dbbc47fffd369c44e = L.circleMarker(
+                [37.752, -122.421],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c0b318526e09bddb6b6186cd0896fe1f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00a42918a685913e99ab1dcf603f5134 = $(`<div id="html_00a42918a685913e99ab1dcf603f5134" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Mission<br><b>Date:</b> 01/04/2016 01:00:00</div>`)[0];
+                popup_c0b318526e09bddb6b6186cd0896fe1f.setContent(html_00a42918a685913e99ab1dcf603f5134);
+            
+        
+
+        circle_marker_5adfcbdbd655850dbbc47fffd369c44e.bindPopup(popup_c0b318526e09bddb6b6186cd0896fe1f)
+        ;
+
+        
+    
+    
+            var circle_marker_67c87289517820a378b66b70fc9e60c6 = L.circleMarker(
+                [37.797, -122.438],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_40a6b7bda15bb2dcd1437d69171ebed8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_71ecd889356e3e326c1c5fa712437fd7 = $(`<div id="html_71ecd889356e3e326c1c5fa712437fd7" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/04/2016 02:00:00</div>`)[0];
+                popup_40a6b7bda15bb2dcd1437d69171ebed8.setContent(html_71ecd889356e3e326c1c5fa712437fd7);
+            
+        
+
+        circle_marker_67c87289517820a378b66b70fc9e60c6.bindPopup(popup_40a6b7bda15bb2dcd1437d69171ebed8)
+        ;
+
+        
+    
+    
+            var circle_marker_08fe5b8108e4e8770b67ccddb18581c8 = L.circleMarker(
+                [37.786, -122.415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_74d1a40653c8a7958ea41db60d19c6b5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f3c6be5d8bdb2d3b440a1a894208217c = $(`<div id="html_f3c6be5d8bdb2d3b440a1a894208217c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/04/2016 03:00:00</div>`)[0];
+                popup_74d1a40653c8a7958ea41db60d19c6b5.setContent(html_f3c6be5d8bdb2d3b440a1a894208217c);
+            
+        
+
+        circle_marker_08fe5b8108e4e8770b67ccddb18581c8.bindPopup(popup_74d1a40653c8a7958ea41db60d19c6b5)
+        ;
+
+        
+    
+    
+            var circle_marker_0f551a1e2097a86a75627ac2ff9c6c4d = L.circleMarker(
+                [37.786, -122.409],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_893ce03b4d9e8e53bef9147ad28a63fc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_19e0c6000a6f7293437643499d19348d = $(`<div id="html_19e0c6000a6f7293437643499d19348d" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/04/2016 04:00:00</div>`)[0];
+                popup_893ce03b4d9e8e53bef9147ad28a63fc.setContent(html_19e0c6000a6f7293437643499d19348d);
+            
+        
+
+        circle_marker_0f551a1e2097a86a75627ac2ff9c6c4d.bindPopup(popup_893ce03b4d9e8e53bef9147ad28a63fc)
+        ;
+
+        
+    
+    
+            var circle_marker_6417043539b4196e6a93736a5e69ef55 = L.circleMarker(
+                [37.772, -122.41],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_6232e39d0f0f636cafd9949952922a76 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f9fa27f91f7dae2b0985175aa4eb7430 = $(`<div id="html_f9fa27f91f7dae2b0985175aa4eb7430" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF HEROIN<br><b>District:</b> Southern<br><b>Date:</b> 01/05/2016 00:00:00</div>`)[0];
+                popup_6232e39d0f0f636cafd9949952922a76.setContent(html_f9fa27f91f7dae2b0985175aa4eb7430);
+            
+        
+
+        circle_marker_6417043539b4196e6a93736a5e69ef55.bindPopup(popup_6232e39d0f0f636cafd9949952922a76)
+        ;
+
+        
+    
+    
+            var circle_marker_a6baa7e5bf164a48cad316a75a0b5576 = L.circleMarker(
+                [37.758, -122.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_0c8e9f7dd9dea7521733da60c5b0ca9d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_00fdfcfdad46af76d56f74caee7b9aac = $(`<div id="html_00fdfcfdad46af76d56f74caee7b9aac" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/05/2016 01:00:00</div>`)[0];
+                popup_0c8e9f7dd9dea7521733da60c5b0ca9d.setContent(html_00fdfcfdad46af76d56f74caee7b9aac);
+            
+        
+
+        circle_marker_a6baa7e5bf164a48cad316a75a0b5576.bindPopup(popup_0c8e9f7dd9dea7521733da60c5b0ca9d)
+        ;
+
+        
+    
+    
+            var circle_marker_9a04b292d31b85e8d7b836546d01e944 = L.circleMarker(
+                [37.787, -122.432],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_da8e666f98f0db891ff59f3d51c1d367 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a880dce9d9ea0d43a10fc5ccf2c0b0ce = $(`<div id="html_a880dce9d9ea0d43a10fc5ccf2c0b0ce" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/05/2016 02:00:00</div>`)[0];
+                popup_da8e666f98f0db891ff59f3d51c1d367.setContent(html_a880dce9d9ea0d43a10fc5ccf2c0b0ce);
+            
+        
+
+        circle_marker_9a04b292d31b85e8d7b836546d01e944.bindPopup(popup_da8e666f98f0db891ff59f3d51c1d367)
+        ;
+
+        
+    
+    
+            var circle_marker_8b3a8a16f859d0ffbdff040daab6aa9b = L.circleMarker(
+                [37.784, -122.414],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_6b4f649eba82f3ed078790c37823e0b8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8c3f4029d323883df2b04ea83961708d = $(`<div id="html_8c3f4029d323883df2b04ea83961708d" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/05/2016 03:00:00</div>`)[0];
+                popup_6b4f649eba82f3ed078790c37823e0b8.setContent(html_8c3f4029d323883df2b04ea83961708d);
+            
+        
+
+        circle_marker_8b3a8a16f859d0ffbdff040daab6aa9b.bindPopup(popup_6b4f649eba82f3ed078790c37823e0b8)
+        ;
+
+        
+    
+    
+            var circle_marker_697f25324222747c4bbeb90414d93413 = L.circleMarker(
+                [37.789, -122.408],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_545ef176c174ab1468f9781975ca5d7e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a375a0d441dc3308d4e8cb187a599cb9 = $(`<div id="html_a375a0d441dc3308d4e8cb187a599cb9" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/05/2016 04:00:00</div>`)[0];
+                popup_545ef176c174ab1468f9781975ca5d7e.setContent(html_a375a0d441dc3308d4e8cb187a599cb9);
+            
+        
+
+        circle_marker_697f25324222747c4bbeb90414d93413.bindPopup(popup_545ef176c174ab1468f9781975ca5d7e)
+        ;
+
+        
+    
+    
+            var circle_marker_0654fe85217abcda894c4d92fdea0c9a = L.circleMarker(
+                [37.773, -122.415],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_12a4d44280215981dfb37c87ebaa9453 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2bc5ef3391a12494e1896984a363b84c = $(`<div id="html_2bc5ef3391a12494e1896984a363b84c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/06/2016 00:30:00</div>`)[0];
+                popup_12a4d44280215981dfb37c87ebaa9453.setContent(html_2bc5ef3391a12494e1896984a363b84c);
+            
+        
+
+        circle_marker_0654fe85217abcda894c4d92fdea0c9a.bindPopup(popup_12a4d44280215981dfb37c87ebaa9453)
+        ;
+
+        
+    
+    
+            var circle_marker_e80a545bf428d8b235a58be298e0f9d0 = L.circleMarker(
+                [37.764, -122.426],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_bbf9929eeb223645947534b8ed79751e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_44027f08ebc2fe9db489bb590d1bf5ba = $(`<div id="html_44027f08ebc2fe9db489bb590d1bf5ba" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Mission<br><b>Date:</b> 01/06/2016 01:00:00</div>`)[0];
+                popup_bbf9929eeb223645947534b8ed79751e.setContent(html_44027f08ebc2fe9db489bb590d1bf5ba);
+            
+        
+
+        circle_marker_e80a545bf428d8b235a58be298e0f9d0.bindPopup(popup_bbf9929eeb223645947534b8ed79751e)
+        ;
+
+        
+    
+    
+            var circle_marker_5af60354fa00634af45d4bd9a38b51fe = L.circleMarker(
+                [37.795, -122.436],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c6f5bb1e8d25b9e5e4c3991f2e4d17e4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_528feb83ce6e263226ac09be19067b17 = $(`<div id="html_528feb83ce6e263226ac09be19067b17" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/06/2016 02:00:00</div>`)[0];
+                popup_c6f5bb1e8d25b9e5e4c3991f2e4d17e4.setContent(html_528feb83ce6e263226ac09be19067b17);
+            
+        
+
+        circle_marker_5af60354fa00634af45d4bd9a38b51fe.bindPopup(popup_c6f5bb1e8d25b9e5e4c3991f2e4d17e4)
+        ;
+
+        
+    
+    
+            var circle_marker_42b1860fed4740f9b08dc679272b9e6c = L.circleMarker(
+                [37.786, -122.417],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_bc784a2ffc7e4d88b377faab4827d619 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a58fec61a49328c1b398d760bc4a6599 = $(`<div id="html_a58fec61a49328c1b398d760bc4a6599" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/06/2016 03:00:00</div>`)[0];
+                popup_bc784a2ffc7e4d88b377faab4827d619.setContent(html_a58fec61a49328c1b398d760bc4a6599);
+            
+        
+
+        circle_marker_42b1860fed4740f9b08dc679272b9e6c.bindPopup(popup_bc784a2ffc7e4d88b377faab4827d619)
+        ;
+
+        
+    
+    
+            var circle_marker_d062e6f36bbf280d97f717d5e7cf4a8f = L.circleMarker(
+                [37.789, -122.402],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_daaeb05dd0d6a545c0d606c68f66325c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7ed5ed6cb5df58b1e7ed34bb4c8b3867 = $(`<div id="html_7ed5ed6cb5df58b1e7ed34bb4c8b3867" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/06/2016 04:00:00</div>`)[0];
+                popup_daaeb05dd0d6a545c0d606c68f66325c.setContent(html_7ed5ed6cb5df58b1e7ed34bb4c8b3867);
+            
+        
+
+        circle_marker_d062e6f36bbf280d97f717d5e7cf4a8f.bindPopup(popup_daaeb05dd0d6a545c0d606c68f66325c)
+        ;
+
+        
+    
+    
+            var circle_marker_1e0615b91b29ba3593e4b418a9e2d829 = L.circleMarker(
+                [37.78, -122.412],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_988b0eb622961efd6ceede047e3609cd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fd4f6451af7279b8007f4f096a88ec20 = $(`<div id="html_fd4f6451af7279b8007f4f096a88ec20" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/07/2016 00:00:00</div>`)[0];
+                popup_988b0eb622961efd6ceede047e3609cd.setContent(html_fd4f6451af7279b8007f4f096a88ec20);
+            
+        
+
+        circle_marker_1e0615b91b29ba3593e4b418a9e2d829.bindPopup(popup_988b0eb622961efd6ceede047e3609cd)
+        ;
+
+        
+    
+    
+            var circle_marker_3c8dd1a8707982983c378d537fd7a09e = L.circleMarker(
+                [37.762, -122.424],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_e156c427a115d4bd74e4a29b41ff8f72 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f92e4b4eefded8c9490e2f8dc30da98a = $(`<div id="html_f92e4b4eefded8c9490e2f8dc30da98a" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Mission<br><b>Date:</b> 01/07/2016 01:00:00</div>`)[0];
+                popup_e156c427a115d4bd74e4a29b41ff8f72.setContent(html_f92e4b4eefded8c9490e2f8dc30da98a);
+            
+        
+
+        circle_marker_3c8dd1a8707982983c378d537fd7a09e.bindPopup(popup_e156c427a115d4bd74e4a29b41ff8f72)
+        ;
+
+        
+    
+    
+            var circle_marker_2e16c111adc3f6d734320521c29de00c = L.circleMarker(
+                [37.789, -122.418],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_ce412881e32125793aa9cfed7c9d7ef7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2e672cc7329389227071568d585c9fb3 = $(`<div id="html_2e672cc7329389227071568d585c9fb3" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/07/2016 02:00:00</div>`)[0];
+                popup_ce412881e32125793aa9cfed7c9d7ef7.setContent(html_2e672cc7329389227071568d585c9fb3);
+            
+        
+
+        circle_marker_2e16c111adc3f6d734320521c29de00c.bindPopup(popup_ce412881e32125793aa9cfed7c9d7ef7)
+        ;
+
+        
+    
+    
+            var circle_marker_34f4fa0ee032f2882971be8765f33223 = L.circleMarker(
+                [37.782, -122.416],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_cd0123fdada6c1b656efe0ed40f01a94 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_48dc4964065909df271807b9222245f0 = $(`<div id="html_48dc4964065909df271807b9222245f0" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/07/2016 03:00:00</div>`)[0];
+                popup_cd0123fdada6c1b656efe0ed40f01a94.setContent(html_48dc4964065909df271807b9222245f0);
+            
+        
+
+        circle_marker_34f4fa0ee032f2882971be8765f33223.bindPopup(popup_cd0123fdada6c1b656efe0ed40f01a94)
+        ;
+
+        
+    
+    
+            var circle_marker_831b2b95a772b0f47ef255792bd7b412 = L.circleMarker(
+                [37.791, -122.406],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_29ee52a87762e0d3357e3113f1d2ffe8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e73ad71e3d041edceb3ab3938b76fabd = $(`<div id="html_e73ad71e3d041edceb3ab3938b76fabd" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/07/2016 04:00:00</div>`)[0];
+                popup_29ee52a87762e0d3357e3113f1d2ffe8.setContent(html_e73ad71e3d041edceb3ab3938b76fabd);
+            
+        
+
+        circle_marker_831b2b95a772b0f47ef255792bd7b412.bindPopup(popup_29ee52a87762e0d3357e3113f1d2ffe8)
+        ;
+
+        
+    
+    
+            var circle_marker_b644c560c685b700e4745c873c7a22f0 = L.circleMarker(
+                [37.77, -122.394],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_d25e3042d1160cb8c952e35e1031cf76 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5e6e00cd19ba55a68587da16a4d2e544 = $(`<div id="html_5e6e00cd19ba55a68587da16a4d2e544" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF COCAINE<br><b>District:</b> Southern<br><b>Date:</b> 01/08/2016 00:30:00</div>`)[0];
+                popup_d25e3042d1160cb8c952e35e1031cf76.setContent(html_5e6e00cd19ba55a68587da16a4d2e544);
+            
+        
+
+        circle_marker_b644c560c685b700e4745c873c7a22f0.bindPopup(popup_d25e3042d1160cb8c952e35e1031cf76)
+        ;
+
+        
+    
+    
+            var circle_marker_df0df3f42b2a0c5a30f84adb8d37fd35 = L.circleMarker(
+                [37.761, -122.421],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_3fa3a3cb3191d90a37968996d692010e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9075a304e4c1ddfd7e1c32445349fd16 = $(`<div id="html_9075a304e4c1ddfd7e1c32445349fd16" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/08/2016 01:00:00</div>`)[0];
+                popup_3fa3a3cb3191d90a37968996d692010e.setContent(html_9075a304e4c1ddfd7e1c32445349fd16);
+            
+        
+
+        circle_marker_df0df3f42b2a0c5a30f84adb8d37fd35.bindPopup(popup_3fa3a3cb3191d90a37968996d692010e)
+        ;
+
+        
+    
+    
+            var circle_marker_f23b74f1a6586f084b4767c4cb02feb8 = L.circleMarker(
+                [37.798, -122.436],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_375d4439b764a54eb8fb37b3723799e6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_23d587e61f6cd930bb8e7e9abd5eef53 = $(`<div id="html_23d587e61f6cd930bb8e7e9abd5eef53" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/08/2016 02:00:00</div>`)[0];
+                popup_375d4439b764a54eb8fb37b3723799e6.setContent(html_23d587e61f6cd930bb8e7e9abd5eef53);
+            
+        
+
+        circle_marker_f23b74f1a6586f084b4767c4cb02feb8.bindPopup(popup_375d4439b764a54eb8fb37b3723799e6)
+        ;
+
+        
+    
+    
+            var circle_marker_edeb1064dea7eb2c74eb8c42c5edac19 = L.circleMarker(
+                [37.786, -122.413],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_d4d973429f92715d40eff0a2d356a9d6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_39d17b6fab5b2cbad9aceeeb387d99cb = $(`<div id="html_39d17b6fab5b2cbad9aceeeb387d99cb" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/08/2016 03:00:00</div>`)[0];
+                popup_d4d973429f92715d40eff0a2d356a9d6.setContent(html_39d17b6fab5b2cbad9aceeeb387d99cb);
+            
+        
+
+        circle_marker_edeb1064dea7eb2c74eb8c42c5edac19.bindPopup(popup_d4d973429f92715d40eff0a2d356a9d6)
+        ;
+
+        
+    
+    
+            var circle_marker_a4fc5c3a66580725c111d447479bf8a4 = L.circleMarker(
+                [37.788, -122.409],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_0b88feafcfc2b2a5df29bfa10533cb5a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_540fa580ac02bb76e4709211438c516e = $(`<div id="html_540fa580ac02bb76e4709211438c516e" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/08/2016 04:00:00</div>`)[0];
+                popup_0b88feafcfc2b2a5df29bfa10533cb5a.setContent(html_540fa580ac02bb76e4709211438c516e);
+            
+        
+
+        circle_marker_a4fc5c3a66580725c111d447479bf8a4.bindPopup(popup_0b88feafcfc2b2a5df29bfa10533cb5a)
+        ;
+
+        
+    
+    
+            var circle_marker_d82b0414c740afd2088ddb0eb31a54ad = L.circleMarker(
+                [37.776, -122.394],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_3bae19a6a8f10380f8fc6eb78d1434d3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8772d2a2c0a49ce9f90574282db821c5 = $(`<div id="html_8772d2a2c0a49ce9f90574282db821c5" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/09/2016 00:00:00</div>`)[0];
+                popup_3bae19a6a8f10380f8fc6eb78d1434d3.setContent(html_8772d2a2c0a49ce9f90574282db821c5);
+            
+        
+
+        circle_marker_d82b0414c740afd2088ddb0eb31a54ad.bindPopup(popup_3bae19a6a8f10380f8fc6eb78d1434d3)
+        ;
+
+        
+    
+    
+            var circle_marker_7795ec63f0f7f3a8f3e05d876c69a707 = L.circleMarker(
+                [37.759, -122.42],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_194e41d274271c85e91c1d6a0efe51f1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c153cc58ae6dba689386801b99e5f056 = $(`<div id="html_c153cc58ae6dba689386801b99e5f056" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Mission<br><b>Date:</b> 01/09/2016 01:00:00</div>`)[0];
+                popup_194e41d274271c85e91c1d6a0efe51f1.setContent(html_c153cc58ae6dba689386801b99e5f056);
+            
+        
+
+        circle_marker_7795ec63f0f7f3a8f3e05d876c69a707.bindPopup(popup_194e41d274271c85e91c1d6a0efe51f1)
+        ;
+
+        
+    
+    
+            var circle_marker_dd1938850572d58268e0fb88f6ad231a = L.circleMarker(
+                [37.785, -122.414],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_b59688450c773a3fd74d27c240864569 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bd35c9e6396afa59a8eff10f2fac6934 = $(`<div id="html_bd35c9e6396afa59a8eff10f2fac6934" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/09/2016 02:00:00</div>`)[0];
+                popup_b59688450c773a3fd74d27c240864569.setContent(html_bd35c9e6396afa59a8eff10f2fac6934);
+            
+        
+
+        circle_marker_dd1938850572d58268e0fb88f6ad231a.bindPopup(popup_b59688450c773a3fd74d27c240864569)
+        ;
+
+        
+    
+    
+            var circle_marker_671ae0748dd80bb9c099ce2edeecfe6b = L.circleMarker(
+                [37.785, -122.406],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_70f44130c8cd7ddd8f6e7c83fd1a0881 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f47492f2d20dd2c23b980372e937463 = $(`<div id="html_7f47492f2d20dd2c23b980372e937463" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/09/2016 03:00:00</div>`)[0];
+                popup_70f44130c8cd7ddd8f6e7c83fd1a0881.setContent(html_7f47492f2d20dd2c23b980372e937463);
+            
+        
+
+        circle_marker_671ae0748dd80bb9c099ce2edeecfe6b.bindPopup(popup_70f44130c8cd7ddd8f6e7c83fd1a0881)
+        ;
+
+        
+    
+    
+            var circle_marker_ab8ea93293e9dc60d008435459b3de95 = L.circleMarker(
+                [37.798, -122.421],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_5fe7852ca22a944ca2cd04756ee6fe7d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b5e7288fb66e528d2b808f765c3b1507 = $(`<div id="html_b5e7288fb66e528d2b808f765c3b1507" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/09/2016 04:00:00</div>`)[0];
+                popup_5fe7852ca22a944ca2cd04756ee6fe7d.setContent(html_b5e7288fb66e528d2b808f765c3b1507);
+            
+        
+
+        circle_marker_ab8ea93293e9dc60d008435459b3de95.bindPopup(popup_5fe7852ca22a944ca2cd04756ee6fe7d)
+        ;
+
+        
+    
+    
+            var circle_marker_8bde75179295d8b59fdea34777fbbbdd = L.circleMarker(
+                [37.785, -122.401],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_4795b4b05d544824c55020e09287fa9d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e81100eeb8aa11139b0165b506c3faca = $(`<div id="html_e81100eeb8aa11139b0165b506c3faca" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/10/2016 00:30:00</div>`)[0];
+                popup_4795b4b05d544824c55020e09287fa9d.setContent(html_e81100eeb8aa11139b0165b506c3faca);
+            
+        
+
+        circle_marker_8bde75179295d8b59fdea34777fbbbdd.bindPopup(popup_4795b4b05d544824c55020e09287fa9d)
+        ;
+
+        
+    
+    
+            var circle_marker_aaf985850392d42e0de43e862831761c = L.circleMarker(
+                [37.755, -122.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c39918aabfb84c94df7f3026ba3e093f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_74cc5685929b4b20357a1cb174819429 = $(`<div id="html_74cc5685929b4b20357a1cb174819429" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/10/2016 01:00:00</div>`)[0];
+                popup_c39918aabfb84c94df7f3026ba3e093f.setContent(html_74cc5685929b4b20357a1cb174819429);
+            
+        
+
+        circle_marker_aaf985850392d42e0de43e862831761c.bindPopup(popup_c39918aabfb84c94df7f3026ba3e093f)
+        ;
+
+        
+    
+    
+            var circle_marker_1f41a518610e13ee31c86dc73e11b859 = L.circleMarker(
+                [37.801, -122.439],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_f0697c8e30b4c16d7093b63dc27fc980 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_abdf37a74abb2c0473406b3cbdef0617 = $(`<div id="html_abdf37a74abb2c0473406b3cbdef0617" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/10/2016 02:00:00</div>`)[0];
+                popup_f0697c8e30b4c16d7093b63dc27fc980.setContent(html_abdf37a74abb2c0473406b3cbdef0617);
+            
+        
+
+        circle_marker_1f41a518610e13ee31c86dc73e11b859.bindPopup(popup_f0697c8e30b4c16d7093b63dc27fc980)
+        ;
+
+        
+    
+    
+            var circle_marker_3dfdcd2c01df4e032e99ae9aaf7bb9f5 = L.circleMarker(
+                [37.786, -122.41],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_a3b803df5e6f2477fe2a93eb4d007ee3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6a943cc6d8e56b3439c5f0400126d4b7 = $(`<div id="html_6a943cc6d8e56b3439c5f0400126d4b7" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/10/2016 03:00:00</div>`)[0];
+                popup_a3b803df5e6f2477fe2a93eb4d007ee3.setContent(html_6a943cc6d8e56b3439c5f0400126d4b7);
+            
+        
+
+        circle_marker_3dfdcd2c01df4e032e99ae9aaf7bb9f5.bindPopup(popup_a3b803df5e6f2477fe2a93eb4d007ee3)
+        ;
+
+        
+    
+    
+            var circle_marker_ee5947e7484ad8a0103aec024bf942c5 = L.circleMarker(
+                [37.795, -122.409],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_fc587c0ec7defb999d93c3131da646a0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1cf5c5c7760c0558d4eb0eba27797e5c = $(`<div id="html_1cf5c5c7760c0558d4eb0eba27797e5c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/10/2016 04:00:00</div>`)[0];
+                popup_fc587c0ec7defb999d93c3131da646a0.setContent(html_1cf5c5c7760c0558d4eb0eba27797e5c);
+            
+        
+
+        circle_marker_ee5947e7484ad8a0103aec024bf942c5.bindPopup(popup_fc587c0ec7defb999d93c3131da646a0)
+        ;
+
+        
+    
+    
+            var circle_marker_6d2aa3911a6c42b2c1e6f5ab6a06df87 = L.circleMarker(
+                [37.784, -122.408],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_e00d03563861851e18aa1ece7fb57cd0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9e8a74e9b2a0a01bc25a18d7f259d606 = $(`<div id="html_9e8a74e9b2a0a01bc25a18d7f259d606" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF HEROIN<br><b>District:</b> Southern<br><b>Date:</b> 01/11/2016 00:00:00</div>`)[0];
+                popup_e00d03563861851e18aa1ece7fb57cd0.setContent(html_9e8a74e9b2a0a01bc25a18d7f259d606);
+            
+        
+
+        circle_marker_6d2aa3911a6c42b2c1e6f5ab6a06df87.bindPopup(popup_e00d03563861851e18aa1ece7fb57cd0)
+        ;
+
+        
+    
+    
+            var circle_marker_0eeed97bf35914b8074a3c839ed806d2 = L.circleMarker(
+                [37.758, -122.42],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_f8866e3bad7e63f3cf840e4cf8d0031d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_afe0c0acc145fca4ca0c5c6212aa8b46 = $(`<div id="html_afe0c0acc145fca4ca0c5c6212aa8b46" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/11/2016 01:00:00</div>`)[0];
+                popup_f8866e3bad7e63f3cf840e4cf8d0031d.setContent(html_afe0c0acc145fca4ca0c5c6212aa8b46);
+            
+        
+
+        circle_marker_0eeed97bf35914b8074a3c839ed806d2.bindPopup(popup_f8866e3bad7e63f3cf840e4cf8d0031d)
+        ;
+
+        
+    
+    
+            var circle_marker_25e3bebecb241283d0813b78bae745d4 = L.circleMarker(
+                [37.787, -122.433],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_e73e8b49f47d76de9a3bd48d19607ce2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e574608491a136196dd7dd33583731d5 = $(`<div id="html_e574608491a136196dd7dd33583731d5" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/11/2016 02:00:00</div>`)[0];
+                popup_e73e8b49f47d76de9a3bd48d19607ce2.setContent(html_e574608491a136196dd7dd33583731d5);
+            
+        
+
+        circle_marker_25e3bebecb241283d0813b78bae745d4.bindPopup(popup_e73e8b49f47d76de9a3bd48d19607ce2)
+        ;
+
+        
+    
+    
+            var circle_marker_324ccd3336a1354206d0669ad4c907ee = L.circleMarker(
+                [37.787, -122.422],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c1dfd3b62d307d87dc592bc1c52a3380 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_63da98598fc38360d4b389d3f6172137 = $(`<div id="html_63da98598fc38360d4b389d3f6172137" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/11/2016 03:00:00</div>`)[0];
+                popup_c1dfd3b62d307d87dc592bc1c52a3380.setContent(html_63da98598fc38360d4b389d3f6172137);
+            
+        
+
+        circle_marker_324ccd3336a1354206d0669ad4c907ee.bindPopup(popup_c1dfd3b62d307d87dc592bc1c52a3380)
+        ;
+
+        
+    
+    
+            var circle_marker_88d7d876cb5524151a8db962bb597970 = L.circleMarker(
+                [37.786, -122.413],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_9171661e99335edf2964da25f5444a15 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e2941b23ab7756df5ea57d73d0acb638 = $(`<div id="html_e2941b23ab7756df5ea57d73d0acb638" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/11/2016 04:00:00</div>`)[0];
+                popup_9171661e99335edf2964da25f5444a15.setContent(html_e2941b23ab7756df5ea57d73d0acb638);
+            
+        
+
+        circle_marker_88d7d876cb5524151a8db962bb597970.bindPopup(popup_9171661e99335edf2964da25f5444a15)
+        ;
+
+        
+    
+    
+            var circle_marker_1cda8db258dc8c70d7fec92ef88bda70 = L.circleMarker(
+                [37.771, -122.412],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_8e25ebf55e9dd8858401e9130651eee0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2a927bd94c71f4eccd8802e86de18f8e = $(`<div id="html_2a927bd94c71f4eccd8802e86de18f8e" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/12/2016 00:30:00</div>`)[0];
+                popup_8e25ebf55e9dd8858401e9130651eee0.setContent(html_2a927bd94c71f4eccd8802e86de18f8e);
+            
+        
+
+        circle_marker_1cda8db258dc8c70d7fec92ef88bda70.bindPopup(popup_8e25ebf55e9dd8858401e9130651eee0)
+        ;
+
+        
+    
+    
+            var circle_marker_ecec3818ea29da81afec494c021806aa = L.circleMarker(
+                [37.748, -122.418],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_f09d9bcaf3eff22515dd79ddf9d26773 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7812383fea8a36a879889d20242e96a6 = $(`<div id="html_7812383fea8a36a879889d20242e96a6" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Mission<br><b>Date:</b> 01/12/2016 01:00:00</div>`)[0];
+                popup_f09d9bcaf3eff22515dd79ddf9d26773.setContent(html_7812383fea8a36a879889d20242e96a6);
+            
+        
+
+        circle_marker_ecec3818ea29da81afec494c021806aa.bindPopup(popup_f09d9bcaf3eff22515dd79ddf9d26773)
+        ;
+
+        
+    
+    
+            var circle_marker_7bd9e6ea64615d6afa3b35f523f8c339 = L.circleMarker(
+                [37.791, -122.425],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_67f426c5cf7f67600a90c5bb95078e9c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87f889a569bc64517e995fd0194a0f0d = $(`<div id="html_87f889a569bc64517e995fd0194a0f0d" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/12/2016 02:00:00</div>`)[0];
+                popup_67f426c5cf7f67600a90c5bb95078e9c.setContent(html_87f889a569bc64517e995fd0194a0f0d);
+            
+        
+
+        circle_marker_7bd9e6ea64615d6afa3b35f523f8c339.bindPopup(popup_67f426c5cf7f67600a90c5bb95078e9c)
+        ;
+
+        
+    
+    
+            var circle_marker_472f66ddf1b09688c834ff9d74034399 = L.circleMarker(
+                [37.784, -122.394],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_38881111d1875d2a3ca606ef7d2eddf1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3cb0c1c30a93029b0f7e8488f631bc34 = $(`<div id="html_3cb0c1c30a93029b0f7e8488f631bc34" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF COCAINE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/12/2016 03:00:00</div>`)[0];
+                popup_38881111d1875d2a3ca606ef7d2eddf1.setContent(html_3cb0c1c30a93029b0f7e8488f631bc34);
+            
+        
+
+        circle_marker_472f66ddf1b09688c834ff9d74034399.bindPopup(popup_38881111d1875d2a3ca606ef7d2eddf1)
+        ;
+
+        
+    
+    
+            var circle_marker_061276a73e2f53085ef5bc45cfea7e69 = L.circleMarker(
+                [37.79, -122.401],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_2cd4e406b312024883960248bd245abb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_50eff844507963c81e242e2fd3382f69 = $(`<div id="html_50eff844507963c81e242e2fd3382f69" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/12/2016 04:00:00</div>`)[0];
+                popup_2cd4e406b312024883960248bd245abb.setContent(html_50eff844507963c81e242e2fd3382f69);
+            
+        
+
+        circle_marker_061276a73e2f53085ef5bc45cfea7e69.bindPopup(popup_2cd4e406b312024883960248bd245abb)
+        ;
+
+        
+    
+    
+            var circle_marker_3dfc30dd23faa737479e18cc52bd618d = L.circleMarker(
+                [37.772, -122.414],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_dd0daf19d43befea3cd5afe5a4fc3209 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_12c78b8047371ac930bd2db8729887f5 = $(`<div id="html_12c78b8047371ac930bd2db8729887f5" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/13/2016 00:00:00</div>`)[0];
+                popup_dd0daf19d43befea3cd5afe5a4fc3209.setContent(html_12c78b8047371ac930bd2db8729887f5);
+            
+        
+
+        circle_marker_3dfc30dd23faa737479e18cc52bd618d.bindPopup(popup_dd0daf19d43befea3cd5afe5a4fc3209)
+        ;
+
+        
+    
+    
+            var circle_marker_eaed5d3de7a88bf261711e770e71505a = L.circleMarker(
+                [37.744, -122.417],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_6649b310e0662f8b199ae1c611d7b52c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cdeeceee3166d6b187aac382d3586c1d = $(`<div id="html_cdeeceee3166d6b187aac382d3586c1d" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/13/2016 01:00:00</div>`)[0];
+                popup_6649b310e0662f8b199ae1c611d7b52c.setContent(html_cdeeceee3166d6b187aac382d3586c1d);
+            
+        
+
+        circle_marker_eaed5d3de7a88bf261711e770e71505a.bindPopup(popup_6649b310e0662f8b199ae1c611d7b52c)
+        ;
+
+        
+    
+    
+            var circle_marker_db94436453cffee3c13ffbbfb320fc8f = L.circleMarker(
+                [37.788, -122.423],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_b694d49c6a93359b061d336ec38c4f6f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0f9ddb158cb828203ff9ba1dc29529f3 = $(`<div id="html_0f9ddb158cb828203ff9ba1dc29529f3" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/13/2016 02:00:00</div>`)[0];
+                popup_b694d49c6a93359b061d336ec38c4f6f.setContent(html_0f9ddb158cb828203ff9ba1dc29529f3);
+            
+        
+
+        circle_marker_db94436453cffee3c13ffbbfb320fc8f.bindPopup(popup_b694d49c6a93359b061d336ec38c4f6f)
+        ;
+
+        
+    
+    
+            var circle_marker_0d1816f487eadfed73a634ac69726d65 = L.circleMarker(
+                [37.781, -122.406],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_ec31e348f0f58a470632ccc28f69ed52 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bd11a5fa8871b5c5d8f954be89b13a9e = $(`<div id="html_bd11a5fa8871b5c5d8f954be89b13a9e" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/13/2016 03:00:00</div>`)[0];
+                popup_ec31e348f0f58a470632ccc28f69ed52.setContent(html_bd11a5fa8871b5c5d8f954be89b13a9e);
+            
+        
+
+        circle_marker_0d1816f487eadfed73a634ac69726d65.bindPopup(popup_ec31e348f0f58a470632ccc28f69ed52)
+        ;
+
+        
+    
+    
+            var circle_marker_3e71ebb34eefcc31bd124786b00e1040 = L.circleMarker(
+                [37.792, -122.402],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c3456f3a4d8aedf933a624ff836ddf92 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e07bdcd2fc69ffedc125aa4597d8d281 = $(`<div id="html_e07bdcd2fc69ffedc125aa4597d8d281" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/13/2016 04:00:00</div>`)[0];
+                popup_c3456f3a4d8aedf933a624ff836ddf92.setContent(html_e07bdcd2fc69ffedc125aa4597d8d281);
+            
+        
+
+        circle_marker_3e71ebb34eefcc31bd124786b00e1040.bindPopup(popup_c3456f3a4d8aedf933a624ff836ddf92)
+        ;
+
+        
+    
+    
+            var circle_marker_8a34f8e28f4af46ce679123346af1b57 = L.circleMarker(
+                [37.774, -122.416],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_0ba6031cadc53cc59a8b56fbd7f10c27 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3705b1eb216cfcfaa73f100b3bcdf016 = $(`<div id="html_3705b1eb216cfcfaa73f100b3bcdf016" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> Southern<br><b>Date:</b> 01/14/2016 00:30:00</div>`)[0];
+                popup_0ba6031cadc53cc59a8b56fbd7f10c27.setContent(html_3705b1eb216cfcfaa73f100b3bcdf016);
+            
+        
+
+        circle_marker_8a34f8e28f4af46ce679123346af1b57.bindPopup(popup_0ba6031cadc53cc59a8b56fbd7f10c27)
+        ;
+
+        
+    
+    
+            var circle_marker_616ea2c87b64199a821f129c03f1c5d0 = L.circleMarker(
+                [37.741, -122.416],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_9ec1d54ae79ed78b67863be9ea2daaa2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_356f64723d39ac0b90e4c467d65c7916 = $(`<div id="html_356f64723d39ac0b90e4c467d65c7916" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/14/2016 01:00:00</div>`)[0];
+                popup_9ec1d54ae79ed78b67863be9ea2daaa2.setContent(html_356f64723d39ac0b90e4c467d65c7916);
+            
+        
+
+        circle_marker_616ea2c87b64199a821f129c03f1c5d0.bindPopup(popup_9ec1d54ae79ed78b67863be9ea2daaa2)
+        ;
+
+        
+    
+    
+            var circle_marker_a3cdf5390b9ea033946df97b8cd5390f = L.circleMarker(
+                [37.787, -122.42],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_2e21873d498fdb4f1271761709b78b2c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0d38a7493b30986ca8bbe039416fb621 = $(`<div id="html_0d38a7493b30986ca8bbe039416fb621" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/14/2016 02:00:00</div>`)[0];
+                popup_2e21873d498fdb4f1271761709b78b2c.setContent(html_0d38a7493b30986ca8bbe039416fb621);
+            
+        
+
+        circle_marker_a3cdf5390b9ea033946df97b8cd5390f.bindPopup(popup_2e21873d498fdb4f1271761709b78b2c)
+        ;
+
+        
+    
+    
+            var circle_marker_03cbd357e8f451064d43dd1c79cbb8f3 = L.circleMarker(
+                [37.783, -122.409],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c22dcbd0b42b3b8aae0609f959449ce5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2d028241d339a473c45d2325af7ff377 = $(`<div id="html_2d028241d339a473c45d2325af7ff377" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/14/2016 03:00:00</div>`)[0];
+                popup_c22dcbd0b42b3b8aae0609f959449ce5.setContent(html_2d028241d339a473c45d2325af7ff377);
+            
+        
+
+        circle_marker_03cbd357e8f451064d43dd1c79cbb8f3.bindPopup(popup_c22dcbd0b42b3b8aae0609f959449ce5)
+        ;
+
+        
+    
+    
+            var circle_marker_df72009e3f9e4ec6c7214aeb1bc25d70 = L.circleMarker(
+                [37.793, -122.398],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_e68e2ecff47b04594d089ea41459375f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_42604c2708e84c1a14cbd76ecdcbc51b = $(`<div id="html_42604c2708e84c1a14cbd76ecdcbc51b" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/14/2016 04:00:00</div>`)[0];
+                popup_e68e2ecff47b04594d089ea41459375f.setContent(html_42604c2708e84c1a14cbd76ecdcbc51b);
+            
+        
+
+        circle_marker_df72009e3f9e4ec6c7214aeb1bc25d70.bindPopup(popup_e68e2ecff47b04594d089ea41459375f)
+        ;
+
+        
+    
+    
+            var circle_marker_1430779c80addbb51ea0b95260b3af3c = L.circleMarker(
+                [37.775, -122.418],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_769ce50f94217a871f447a43fcbb5880 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3d20ea08910f50cb5b514f3b03c1e0a5 = $(`<div id="html_3d20ea08910f50cb5b514f3b03c1e0a5" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/15/2016 00:00:00</div>`)[0];
+                popup_769ce50f94217a871f447a43fcbb5880.setContent(html_3d20ea08910f50cb5b514f3b03c1e0a5);
+            
+        
+
+        circle_marker_1430779c80addbb51ea0b95260b3af3c.bindPopup(popup_769ce50f94217a871f447a43fcbb5880)
+        ;
+
+        
+    
+    
+            var circle_marker_d189ab3994c4541ca7fe97275d9161fa = L.circleMarker(
+                [37.75, -122.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_1484988e55717cc5589f537b0130b90a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_37b159928ad40bf0bdf24138725bd0d7 = $(`<div id="html_37b159928ad40bf0bdf24138725bd0d7" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Mission<br><b>Date:</b> 01/15/2016 01:00:00</div>`)[0];
+                popup_1484988e55717cc5589f537b0130b90a.setContent(html_37b159928ad40bf0bdf24138725bd0d7);
+            
+        
+
+        circle_marker_d189ab3994c4541ca7fe97275d9161fa.bindPopup(popup_1484988e55717cc5589f537b0130b90a)
+        ;
+
+        
+    
+    
+            var circle_marker_47457d6cd16b4977078806b194020c29 = L.circleMarker(
+                [37.786, -122.427],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_23b33793e9790041a3f86d8688f351f5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_90d0cb9eed0c00e0b558bd3b2e5eb12a = $(`<div id="html_90d0cb9eed0c00e0b558bd3b2e5eb12a" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/15/2016 02:00:00</div>`)[0];
+                popup_23b33793e9790041a3f86d8688f351f5.setContent(html_90d0cb9eed0c00e0b558bd3b2e5eb12a);
+            
+        
+
+        circle_marker_47457d6cd16b4977078806b194020c29.bindPopup(popup_23b33793e9790041a3f86d8688f351f5)
+        ;
+
+        
+    
+    
+            var circle_marker_fd98de85dfa4b394532cbe2120620f0b = L.circleMarker(
+                [37.784, -122.411],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_6aa139b16e968a3ffd81787fcbdd3505 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3f3e4c919d9c1e206091607b07576e61 = $(`<div id="html_3f3e4c919d9c1e206091607b07576e61" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF MARIJUANA<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/15/2016 03:00:00</div>`)[0];
+                popup_6aa139b16e968a3ffd81787fcbdd3505.setContent(html_3f3e4c919d9c1e206091607b07576e61);
+            
+        
+
+        circle_marker_fd98de85dfa4b394532cbe2120620f0b.bindPopup(popup_6aa139b16e968a3ffd81787fcbdd3505)
+        ;
+
+        
+    
+    
+            var circle_marker_327529e27a25ad0a39a98c03cdea4883 = L.circleMarker(
+                [37.794, -122.396],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_b997527f1cdb46da85810c3adb4fda40 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d2ccb5a37e6c025a7e40b7ea7c5142bc = $(`<div id="html_d2ccb5a37e6c025a7e40b7ea7c5142bc" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/15/2016 04:00:00</div>`)[0];
+                popup_b997527f1cdb46da85810c3adb4fda40.setContent(html_d2ccb5a37e6c025a7e40b7ea7c5142bc);
+            
+        
+
+        circle_marker_327529e27a25ad0a39a98c03cdea4883.bindPopup(popup_b997527f1cdb46da85810c3adb4fda40)
+        ;
+
+        
+    
+    
+            var circle_marker_79e3c5ef1f9f31a7581734bede8d99e1 = L.circleMarker(
+                [37.767, -122.42],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_fdbbdb052d8fdc19ab1eb88bfa1d56ee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dffe854a7982eb80a7ad16d8fcad935b = $(`<div id="html_dffe854a7982eb80a7ad16d8fcad935b" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/16/2016 00:30:00</div>`)[0];
+                popup_fdbbdb052d8fdc19ab1eb88bfa1d56ee.setContent(html_dffe854a7982eb80a7ad16d8fcad935b);
+            
+        
+
+        circle_marker_79e3c5ef1f9f31a7581734bede8d99e1.bindPopup(popup_fdbbdb052d8fdc19ab1eb88bfa1d56ee)
+        ;
+
+        
+    
+    
+            var circle_marker_9c2867654b432506c6891052e1810f09 = L.circleMarker(
+                [37.739, -122.416],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c0ce9dd8a1b614d72654b36f675519fe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b92bd58f781134552f1aa808716a1b71 = $(`<div id="html_b92bd58f781134552f1aa808716a1b71" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/16/2016 01:00:00</div>`)[0];
+                popup_c0ce9dd8a1b614d72654b36f675519fe.setContent(html_b92bd58f781134552f1aa808716a1b71);
+            
+        
+
+        circle_marker_9c2867654b432506c6891052e1810f09.bindPopup(popup_c0ce9dd8a1b614d72654b36f675519fe)
+        ;
+
+        
+    
+    
+            var circle_marker_5c856a90673d00cf5c371314cc1b3f60 = L.circleMarker(
+                [37.787, -122.43],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_cfd0318ae7a6c5bf4e1c00dbbb1f4515 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1e6f461e2a65bb1f6a5a977ea8a636d7 = $(`<div id="html_1e6f461e2a65bb1f6a5a977ea8a636d7" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/16/2016 02:00:00</div>`)[0];
+                popup_cfd0318ae7a6c5bf4e1c00dbbb1f4515.setContent(html_1e6f461e2a65bb1f6a5a977ea8a636d7);
+            
+        
+
+        circle_marker_5c856a90673d00cf5c371314cc1b3f60.bindPopup(popup_cfd0318ae7a6c5bf4e1c00dbbb1f4515)
+        ;
+
+        
+    
+    
+            var circle_marker_8558694da23866c330a76f4c2e79a210 = L.circleMarker(
+                [37.785, -122.413],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_4b99cf335d916704fdc71132b4e08b36 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9e813033e4f61cf01e9030930b8976ab = $(`<div id="html_9e813033e4f61cf01e9030930b8976ab" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/16/2016 03:00:00</div>`)[0];
+                popup_4b99cf335d916704fdc71132b4e08b36.setContent(html_9e813033e4f61cf01e9030930b8976ab);
+            
+        
+
+        circle_marker_8558694da23866c330a76f4c2e79a210.bindPopup(popup_4b99cf335d916704fdc71132b4e08b36)
+        ;
+
+        
+    
+    
+            var circle_marker_092d422d408180c8600b68872c5d3bf6 = L.circleMarker(
+                [37.795, -122.394],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_fd1ff1198a385041368b0947e37be328 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_93400b5a72b06a152e67bb9ddf2c50ec = $(`<div id="html_93400b5a72b06a152e67bb9ddf2c50ec" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/16/2016 04:00:00</div>`)[0];
+                popup_fd1ff1198a385041368b0947e37be328.setContent(html_93400b5a72b06a152e67bb9ddf2c50ec);
+            
+        
+
+        circle_marker_092d422d408180c8600b68872c5d3bf6.bindPopup(popup_fd1ff1198a385041368b0947e37be328)
+        ;
+
+        
+    
+    
+            var circle_marker_10cfe27cc8a82205d40ca831f8232265 = L.circleMarker(
+                [37.768, -122.422],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_719547bd931fc8d2bf3561391502efb6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_56477042cac9068fb31559db5f2f9efd = $(`<div id="html_56477042cac9068fb31559db5f2f9efd" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF COCAINE<br><b>District:</b> Southern<br><b>Date:</b> 01/17/2016 00:00:00</div>`)[0];
+                popup_719547bd931fc8d2bf3561391502efb6.setContent(html_56477042cac9068fb31559db5f2f9efd);
+            
+        
+
+        circle_marker_10cfe27cc8a82205d40ca831f8232265.bindPopup(popup_719547bd931fc8d2bf3561391502efb6)
+        ;
+
+        
+    
+    
+            var circle_marker_a09ca345704cf9243c4f8fa9cac183e6 = L.circleMarker(
+                [37.722, -122.415],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_3c14b95d5702a08dacea9cca53b3335e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b4f61d20f42a86e96573dc551b8be65 = $(`<div id="html_3b4f61d20f42a86e96573dc551b8be65" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/17/2016 01:00:00</div>`)[0];
+                popup_3c14b95d5702a08dacea9cca53b3335e.setContent(html_3b4f61d20f42a86e96573dc551b8be65);
+            
+        
+
+        circle_marker_a09ca345704cf9243c4f8fa9cac183e6.bindPopup(popup_3c14b95d5702a08dacea9cca53b3335e)
+        ;
+
+        
+    
+    
+            var circle_marker_d7a68681ad8f56c7e5c31248c18b65c0 = L.circleMarker(
+                [37.788, -122.432],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_596fb41c203e2ec4eb72028a261cdf0c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6a55f09db36e650cdd127be6be85807b = $(`<div id="html_6a55f09db36e650cdd127be6be85807b" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/17/2016 02:00:00</div>`)[0];
+                popup_596fb41c203e2ec4eb72028a261cdf0c.setContent(html_6a55f09db36e650cdd127be6be85807b);
+            
+        
+
+        circle_marker_d7a68681ad8f56c7e5c31248c18b65c0.bindPopup(popup_596fb41c203e2ec4eb72028a261cdf0c)
+        ;
+
+        
+    
+    
+            var circle_marker_2fad962cd04d819602ae3100242be7f5 = L.circleMarker(
+                [37.786, -122.415],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_476591ee22a547618c306683c07a8d49 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d8426fdeb9b23251a7919168043400bb = $(`<div id="html_d8426fdeb9b23251a7919168043400bb" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/17/2016 03:00:00</div>`)[0];
+                popup_476591ee22a547618c306683c07a8d49.setContent(html_d8426fdeb9b23251a7919168043400bb);
+            
+        
+
+        circle_marker_2fad962cd04d819602ae3100242be7f5.bindPopup(popup_476591ee22a547618c306683c07a8d49)
+        ;
+
+        
+    
+    
+            var circle_marker_38e75efdc0ca19dc34f492aada303952 = L.circleMarker(
+                [37.796, -122.392],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_ffe8d144c631d9bf6f6d12511a670f19 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_baffb3a7b36c01b8024a04c7a941b128 = $(`<div id="html_baffb3a7b36c01b8024a04c7a941b128" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/17/2016 04:00:00</div>`)[0];
+                popup_ffe8d144c631d9bf6f6d12511a670f19.setContent(html_baffb3a7b36c01b8024a04c7a941b128);
+            
+        
+
+        circle_marker_38e75efdc0ca19dc34f492aada303952.bindPopup(popup_ffe8d144c631d9bf6f6d12511a670f19)
+        ;
+
+        
+    
+    
+            var circle_marker_44c08339e5f702415eab7ff256762661 = L.circleMarker(
+                [37.769, -122.424],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_7c6046b119ef999df77eb85cbf7c9194 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6c3d861c148c5c396e48e88de154cdfd = $(`<div id="html_6c3d861c148c5c396e48e88de154cdfd" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> SIMPLE ASSAULT<br><b>District:</b> Southern<br><b>Date:</b> 01/18/2016 00:30:00</div>`)[0];
+                popup_7c6046b119ef999df77eb85cbf7c9194.setContent(html_6c3d861c148c5c396e48e88de154cdfd);
+            
+        
+
+        circle_marker_44c08339e5f702415eab7ff256762661.bindPopup(popup_7c6046b119ef999df77eb85cbf7c9194)
+        ;
+
+        
+    
+    
+            var circle_marker_e5bd1a651146f31a4137ed81b26088fc = L.circleMarker(
+                [37.724, -122.424],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_713dc430e6ac5f90000857629af53691 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e8a4aa95d053114d21382dd9a4096e17 = $(`<div id="html_e8a4aa95d053114d21382dd9a4096e17" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT OF PROPERTY<br><b>District:</b> Mission<br><b>Date:</b> 01/18/2016 01:00:00</div>`)[0];
+                popup_713dc430e6ac5f90000857629af53691.setContent(html_e8a4aa95d053114d21382dd9a4096e17);
+            
+        
+
+        circle_marker_e5bd1a651146f31a4137ed81b26088fc.bindPopup(popup_713dc430e6ac5f90000857629af53691)
+        ;
+
+        
+    
+    
+            var circle_marker_7eb86d1823ee8944961ee444c39b8fc7 = L.circleMarker(
+                [37.789, -122.434],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "purple", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_9376927374bba01cc5145bcea93acc4b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7326a2bc8f38c51f3948488f1621d5b5 = $(`<div id="html_7326a2bc8f38c51f3948488f1621d5b5" style="width: 100.0%; height: 100.0%;"><b>Category:</b> BURGLARY<br><b>Description:</b> BURGLARY OF RESIDENCE<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/18/2016 02:00:00</div>`)[0];
+                popup_9376927374bba01cc5145bcea93acc4b.setContent(html_7326a2bc8f38c51f3948488f1621d5b5);
+            
+        
+
+        circle_marker_7eb86d1823ee8944961ee444c39b8fc7.bindPopup(popup_9376927374bba01cc5145bcea93acc4b)
+        ;
+
+        
+    
+    
+            var circle_marker_c3c1d9ff35676712b04ea88e8dfa617d = L.circleMarker(
+                [37.787, -122.417],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_c0160a9fa733a9e020ebd4d3b398760c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f0e5bb2d03cf0b60c266f59e65c51ee = $(`<div id="html_7f0e5bb2d03cf0b60c266f59e65c51ee" style="width: 100.0%; height: 100.0%;"><b>Category:</b> DRUG/NARCOTIC<br><b>Description:</b> POSSESSION OF HEROIN<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/18/2016 03:00:00</div>`)[0];
+                popup_c0160a9fa733a9e020ebd4d3b398760c.setContent(html_7f0e5bb2d03cf0b60c266f59e65c51ee);
+            
+        
+
+        circle_marker_c3c1d9ff35676712b04ea88e8dfa617d.bindPopup(popup_c0160a9fa733a9e020ebd4d3b398760c)
+        ;
+
+        
+    
+    
+            var circle_marker_bbdd98954007e8fb2a3b47c16f2ffb50 = L.circleMarker(
+                [37.789, -122.393],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_6aa108fdfc40f2dd709b428c1258db24 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_870b35a555645325c6a09758fa2436b9 = $(`<div id="html_870b35a555645325c6a09758fa2436b9" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> GRAND THEFT FROM LOCKED AUTO<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/18/2016 04:00:00</div>`)[0];
+                popup_6aa108fdfc40f2dd709b428c1258db24.setContent(html_870b35a555645325c6a09758fa2436b9);
+            
+        
+
+        circle_marker_bbdd98954007e8fb2a3b47c16f2ffb50.bindPopup(popup_6aa108fdfc40f2dd709b428c1258db24)
+        ;
+
+        
+    
+    
+            var circle_marker_392f989ccac57b28c3ab3da9d6775c7b = L.circleMarker(
+                [37.765, -122.426],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_0e2b86576226f6156588ef3029584b31 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2163ba6d962c071b33320eea4f99000d = $(`<div id="html_2163ba6d962c071b33320eea4f99000d" style="width: 100.0%; height: 100.0%;"><b>Category:</b> VANDALISM<br><b>Description:</b> VANDALISM OF PROPERTY<br><b>District:</b> Southern<br><b>Date:</b> 01/19/2016 00:00:00</div>`)[0];
+                popup_0e2b86576226f6156588ef3029584b31.setContent(html_2163ba6d962c071b33320eea4f99000d);
+            
+        
+
+        circle_marker_392f989ccac57b28c3ab3da9d6775c7b.bindPopup(popup_0e2b86576226f6156588ef3029584b31)
+        ;
+
+        
+    
+    
+            var circle_marker_e727ea70578f3115ae100ad74c705334 = L.circleMarker(
+                [37.716, -122.434],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_a0536073ea31a12816bb08a56f617420 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1ef72824e163ad4db933999ed5b32a5c = $(`<div id="html_1ef72824e163ad4db933999ed5b32a5c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> BICYCLE THEFT<br><b>District:</b> Mission<br><b>Date:</b> 01/19/2016 01:00:00</div>`)[0];
+                popup_a0536073ea31a12816bb08a56f617420.setContent(html_1ef72824e163ad4db933999ed5b32a5c);
+            
+        
+
+        circle_marker_e727ea70578f3115ae100ad74c705334.bindPopup(popup_a0536073ea31a12816bb08a56f617420)
+        ;
+
+        
+    
+    
+            var circle_marker_de768eca03b614b945d89ff458933b08 = L.circleMarker(
+                [37.79, -122.437],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_d32a213bfb479249107a37ed97d956fd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e56538089b70ce1a79d8336c1bdc8b0a = $(`<div id="html_e56538089b70ce1a79d8336c1bdc8b0a" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ASSAULT<br><b>Description:</b> AGGRAVATED ASSAULT<br><b>District:</b> NORTHERN<br><b>Date:</b> 01/19/2016 02:00:00</div>`)[0];
+                popup_d32a213bfb479249107a37ed97d956fd.setContent(html_e56538089b70ce1a79d8336c1bdc8b0a);
+            
+        
+
+        circle_marker_de768eca03b614b945d89ff458933b08.bindPopup(popup_d32a213bfb479249107a37ed97d956fd)
+        ;
+
+        
+    
+    
+            var circle_marker_2ec86fd4215e881b28bb0bbd15250636 = L.circleMarker(
+                [37.788, -122.419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_21e6d175a421337a59783084e80af93b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bacd9c9e3877688ddf8827800ca71d9a = $(`<div id="html_bacd9c9e3877688ddf8827800ca71d9a" style="width: 100.0%; height: 100.0%;"><b>Category:</b> LARCENY/THEFT<br><b>Description:</b> PETTY THEFT SHOPLIFTING<br><b>District:</b> Tenderloin<br><b>Date:</b> 01/19/2016 03:00:00</div>`)[0];
+                popup_21e6d175a421337a59783084e80af93b.setContent(html_bacd9c9e3877688ddf8827800ca71d9a);
+            
+        
+
+        circle_marker_2ec86fd4215e881b28bb0bbd15250636.bindPopup(popup_21e6d175a421337a59783084e80af93b)
+        ;
+
+        
+    
+    
+            var circle_marker_bd85ec037ec7410ade6c56c4ad1e9589 = L.circleMarker(
+                [37.79, -122.394],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e6647cc482fef05ff497d7be55794b60);
+        
+    
+        var popup_5db3fbb849b2b008f8a0adb32064dde6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c9dc2a5c1f99ef776c8313ce9938730c = $(`<div id="html_c9dc2a5c1f99ef776c8313ce9938730c" style="width: 100.0%; height: 100.0%;"><b>Category:</b> ROBBERY<br><b>Description:</b> ROBBERY ON STREET BY FORCE<br><b>District:</b> CENTRAL<br><b>Date:</b> 01/19/2016 04:00:00</div>`)[0];
+                popup_5db3fbb849b2b008f8a0adb32064dde6.setContent(html_c9dc2a5c1f99ef776c8313ce9938730c);
+            
+        
+
+        circle_marker_bd85ec037ec7410ade6c56c4ad1e9589.bindPopup(popup_5db3fbb849b2b008f8a0adb32064dde6)
+        ;
+
+        
+    
+    
+            marker_cluster_e6647cc482fef05ff497d7be55794b60.addTo(map_e82f9dc660a57d36fb540e43e91eef7f);
+        
+    
+            var layer_control_762744f731bc8e18303fb2a6b0f41aa4_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_4570974bea5e4040e9aa2a240fa7b717,
+                },
+                overlays :  {
+                    "Crime Incidents" : marker_cluster_e6647cc482fef05ff497d7be55794b60,
+                },
+            };
+            let layer_control_762744f731bc8e18303fb2a6b0f41aa4 = L.control.layers(
+                layer_control_762744f731bc8e18303fb2a6b0f41aa4_layers.base_layers,
+                layer_control_762744f731bc8e18303fb2a6b0f41aa4_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_e82f9dc660a57d36fb540e43e91eef7f);
+
+        
+</script>
+</html>

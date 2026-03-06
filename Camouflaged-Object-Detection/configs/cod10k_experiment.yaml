@@ -1,0 +1,32 @@
+# COD10K dataset experiment configuration
+
+model:
+  name: CODUNet
+  backbone: resnet50
+  pretrained: true
+  num_classes: 1
+
+training:
+  batch_size: 8
+  epochs: 80
+  lr: 0.0001
+  weight_decay: 0.0005
+  optimizer: Adam
+  scheduler: cosine
+  warmup_epochs: 5
+
+dataset:
+  name: COD10K
+  train_images: null  # /path/to/datasets/COD10K/images/train
+  train_masks: null   # /path/to/datasets/COD10K/masks/train
+  val_images: null
+  val_masks: null
+  test_images: null
+  test_masks: null
+  input_size: [352, 352]
+  augment: true
+
+output:
+  checkpoint_dir: checkpoints/cod10k_exp
+  log_dir: logs/cod10k_exp
+  save_freq: 5

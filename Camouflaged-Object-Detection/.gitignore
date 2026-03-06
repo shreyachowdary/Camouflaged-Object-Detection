@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Checkpoints and outputs
+checkpoints/*.pth
+results/
+*.png
+!examples/*.png
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Datasets (large files)
+datasets/*/
+!datasets/.gitkeep
+
+# Logs
+logs/

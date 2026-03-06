@@ -1,0 +1,28 @@
+# Quick training config for sample data (fewer epochs, smaller model)
+
+model:
+  name: CODUNet
+  backbone: resnet34
+  pretrained: false
+  num_classes: 1
+
+training:
+  batch_size: 4
+  epochs: 5
+  lr: 0.001
+  weight_decay: 0.0005
+  optimizer: Adam
+  scheduler: cosine
+  warmup_epochs: 0
+
+dataset:
+  name: sample
+  train_images: datasets/sample/images/train
+  train_masks: datasets/sample/masks/train
+  input_size: [256, 256]
+  augment: true
+
+output:
+  checkpoint_dir: checkpoints/sample_exp
+  log_dir: logs/sample_exp
+  save_freq: 2
